@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite our paper."
+title: "TCA-GRPO"
+type: software
+authors:
+  - family-names: Zhao
+    given-names: Xinpeng
+  - family-names: Liu
+    given-names: Yang
+  - family-names: Chen
+    given-names: Ran
+  - family-names: Ma
+    given-names: Xinyu
+  - family-names: Shi
+    given-names: Daiting
+  - family-names: Ren
+    given-names: Pengjie
+  - family-names: Chen
+    given-names: Zhumin
+  - family-names: Ren
+    given-names: Zhaochun
+  - family-names: Xin
+    given-names: Xin
+version: 0.1.0
+date-released: 2026-08-17
+license: Apache-2.0
+identifiers:
+  - type: other
+    value: "arXiv:2608.12049"
+    description: "Associated paper"
+preferred-citation:
+  type: article
+  title: "Token-Level Credit Assignment Optimization for Generative Document Retrieval"
+  authors:
+    - family-names: Zhao
+      given-names: Xinpeng
+    - family-names: Liu
+      given-names: Yang
+    - family-names: Chen
+      given-names: Ran
+    - family-names: Ma
+      given-names: Xinyu
+    - family-names: Shi
+      given-names: Daiting
+    - family-names: Ren
+      given-names: Pengjie
+    - family-names: Chen
+      given-names: Zhumin
+    - family-names: Ren
+      given-names: Zhaochun
+    - family-names: Xin
+      given-names: Xin
+  year: 2026
+  journal: "arXiv preprint arXiv:2608.12049"
+  url: "https://arxiv.org/abs/2608.12049"

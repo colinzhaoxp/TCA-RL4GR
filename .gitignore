@@ -1,0 +1,32 @@
+# Environments and Python caches
+.venv/
+.conda/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Downloaded datasets and checkpoints
+data/
+checkpoints/
+models/
+
+# Generated features and training artifacts
+features/
+outputs/
+checkpoint-*/
+*.pt
+*.pth
+*.pkl
+*.safetensors
+*.log
+
+# Experiment trackers
+wandb/
+swanlog/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store

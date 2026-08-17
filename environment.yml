@@ -1,0 +1,21 @@
+name: tca-grpo
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - torch==2.6.0
+      - torchvision==0.21.0
+      - transformers==4.57.3
+      - tokenizers==0.22.1
+      - trl==0.26.2
+      - accelerate==1.7.0
+      - datasets==3.6.0
+      - huggingface-hub==0.36.0
+      - safetensors==0.5.3
+      - numpy==2.1.2
+      - sentencepiece==0.2.0
+      - tqdm==4.67.1
+      - modelscope==1.30.0
+      - pytest==9.1.1

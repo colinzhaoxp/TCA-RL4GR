@@ -1,0 +1,17 @@
+TCA-GRPO
+Copyright 2026 the TCA-GRPO contributors
+
+This distribution contains the TCA-GRPO implementation for the paper
+"Token-Level Credit Assignment Optimization for Generative Document Retrieval".
+
+Parts of the data preparation and supervised-model setup are derived from DDRO:
+https://github.com/kidist-amde/ddro
+DDRO is distributed under the Apache License, Version 2.0.
+
+We also thank TRL for its reinforcement-learning training framework:
+https://github.com/huggingface/trl
+
+This project also depends on third-party open-source Python packages. Their
+licenses and notices remain the responsibility of their respective authors.
+Downloaded datasets and model checkpoints are not part of this source-code
+distribution and remain subject to their upstream terms.
